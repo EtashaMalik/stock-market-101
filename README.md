@@ -15,10 +15,14 @@ on real NSE data.
 | Week | Topic | Status |
 |---|---|---|
 | 1 | Python basics, Git, Colab | Done |
-| 2 | Pandas, market data, risk | Upcoming |
+| 2 | Pandas, market data, risk | Done |
 | 3 | Trading strategies | Upcoming |
 | 4 | Backtesting | Upcoming |
 | 5 | Final project: skill or luck? | Upcoming |
 
 ## Contents
 - `week1/`: Python practice notebook
+- `week1/`: First Script
+- `week2/`: Python practice notebook
+- `week2/`: Report Card
+
